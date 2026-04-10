@@ -32,8 +32,8 @@ dependencies = [
 dev = ["pytest", "build", "twine"]
 
 [project.urls]
-Homepage = "https://github.com/JITx-Inc/parts2jitx"
-Issues = "https://github.com/JITx-Inc/parts2jitx/issues"
+Homepage = "https://github.com/d-haldane/parts2jitx"
+Issues = "https://github.com/d-haldane/parts2jitx/issues"
 
 [project.scripts]
 parts2jitx-lcsc = "parts2jitx.lcsc_lookup:main"
