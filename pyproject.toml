@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parts2jitx"
+version = "0.1.0"
+description = "Import electronic part data (LCSC, KiCad, EasyEDA) and convert to JITX component code"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "JITX", email = "info@jitx.com" },
+]
+readme = "README.md"
+keywords = ["jitx", "kicad", "easyeda", "lcsc", "pcb", "eda", "footprint", "component"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+dependencies = [
+    "requests>=2.28",
+    "easyeda2kicad>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "build", "twine"]
+
+[project.urls]
+Homepage = "https://github.com/JITx-Inc/parts2jitx"
+Issues = "https://github.com/JITx-Inc/parts2jitx/issues"
+
+[project.scripts]
+parts2jitx-lcsc = "parts2jitx.lcsc_lookup:main"
+parts2jitx-kicad = "parts2jitx.kicad_to_jitx:main"
